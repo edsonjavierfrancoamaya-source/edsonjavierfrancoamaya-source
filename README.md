@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hola, soy Edson Javier Franco Amaya 👋
+# Hola, soy Edson Javier Franco Amaya 
 
 **Desarrollador Web Full-Stack | QA Automation (en formación)**
 

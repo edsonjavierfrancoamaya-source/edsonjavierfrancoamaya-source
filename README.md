@@ -6,9 +6,9 @@
 
 Construyo aplicaciones web con **Next.js, React y TypeScript** y automatizo pruebas con **Playwright y Selenium**. Me enfoco en escribir código limpio, accesible y con buenas prácticas.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](TU_URL_LINKEDIN)
+[![LinkedIn](https://www.linkedin.com/in/edson-franco-qa)]
 [![Portafolio](https://img.shields.io/badge/Portafolio-%23181818?style=for-the-badge&logo=vercel&logoColor=white)](https://code-stream-next-js-project.vercel.app)
-[![Email](https://img.shields.io/badge/Email-%23EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU_EMAIL)
+[![Email](Mailto: edsonjavierfrancoamaya@gmail.com)]
 
 </div>
 

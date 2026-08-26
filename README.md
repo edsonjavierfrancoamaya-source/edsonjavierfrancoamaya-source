@@ -2,7 +2,7 @@
 
 # Hola, soy Edson Javier Franco Amaya
 
-**Desarrollador Web Full-Stack | QA Automation**
+**QA Automation | Desarrollador Web Full-Stack**
 
 Construyo aplicaciones web con **Next.js, React y TypeScript** y automatizo pruebas con **Playwright y Selenium**. Me enfoco en escribir código limpio, accesible y con buenas prácticas.
 
